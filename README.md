@@ -14,7 +14,7 @@ Choix techniques, mise en œuvre et résultats : microcontrôleur, capteur à ul
 
 ### Présentation de soutenance
 Support présenté lors de la soutenance : contexte, composants, fonctionnement, résultats et perspectives.
-[Consulter la présentation](Présentation.pptx)
+[Consulter la présentation](Présentation.pptx.pptx)
 
 ### Vidéo de démonstration
 Présentation des composants, appairage Bluetooth avec l'application et fonctionnement en temps réel.

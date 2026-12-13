@@ -8,6 +8,10 @@ Ce projet porte sur la conception et la réalisation d'un véhicule mobile à qu
 Définition du besoin, des objectifs et des contraintes du projet.
 [Consulter le cahier des charges](Cahier_de_charge_projet_L3.pdf)
 
+### Code source
+Programme Arduino du véhicule : gestion des moteurs, balayage du servomoteur, mesure de distance non bloquante, arrêt automatique et réception des commandes Bluetooth.
+[Consulter le code](vehicule_obstacles.ino)
+
 ### Rapport final
 Choix techniques, mise en œuvre et résultats : microcontrôleur, capteur à ultrasons (principe et étalonnage), servomoteur, motorisation, programmation, communication Bluetooth et axes d'amélioration.
 [Consulter le rapport final](Rapport_final_BOUAIFEL_KERKAR.pdf)
